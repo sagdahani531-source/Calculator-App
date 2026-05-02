@@ -1,0 +1,122 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 50%, #a855f7 100%);
+}
+
+.calculator {
+  background: #1e1b4b;
+  padding: 25px;
+  border-radius: 25px;
+  box-shadow: 0 25px 60px rgba(0,0,0,0.4);
+  width: 360px;
+}
+
+.display {
+  background: #0f0e2e;
+  padding: 20px;
+  border-radius: 15px;
+  margin-bottom: 20px;
+  text-align: right;
+  min-height: 100px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+
+.previous {
+  color: rgba(255,255,255,0.5);
+  font-size: 16px;
+  min-height: 24px;
+  word-break: break-all;
+}
+
+.current {
+  color: white;
+  font-size: 36px;
+  font-weight: 600;
+  word-break: break-all;
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+button {
+  padding: 20px;
+  border: none;
+  border-radius: 15px;
+  background: #2d2b5e;
+  color: white;
+  font-size: 20px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+button:hover {
+  background: #3d3b7e;
+  transform: translateY(-2px);
+}
+
+button:active {
+  transform: translateY(0);
+}
+
+.operator {
+  background: #6366f1;
+}
+
+.operator:hover {
+  background: #818cf8;
+}
+
+.equals {
+  background: #06b6d4;
+}
+
+.equals:hover {
+  background: #22d3ee;
+}
+
+.clear, .delete {
+  background: #ef4444;
+}
+
+.clear:hover, .delete:hover {
+  background: #f87171;
+}
+
+.span-2 {
+  grid-column: span 2;
+}
+
+/* Responsive */
+@media (max-width: 400px) {
+  .calculator {
+    width: 90%;
+    padding: 20px;
+  }
+  
+  button {
+    padding: 15px;
+    font-size: 18px;
+  }
+  
+  .current {
+    font-size: 28px;
+  }
+}
